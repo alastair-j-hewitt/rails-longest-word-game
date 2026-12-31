@@ -6,8 +6,8 @@ class NewControllerTest < ActionDispatch::IntegrationTest
     assert_response :success
   end
 
-  test "should get score" do
-    get new_score_url
+  test "should post score" do
+    post new_score_url
     assert_response :success
   end
 
